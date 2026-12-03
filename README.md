@@ -9,6 +9,8 @@
 Local AI-assisted video editor for prompt-driven motion, Figma layers, LTX
 previews, and final MP4 renders.
 
+Built by [Amir Mushich](https://amirmushich.com/?ref=gh-vibemotion). More of his builds on [amirmushich.com](https://amirmushich.com/?ref=gh-vibemotion) and [X](https://x.com/AmirMushich).
+
 ## Related projects
 
 - [GapCut](https://github.com/amirmushichge/GapCut) - a smaller local tool for
